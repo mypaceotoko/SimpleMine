@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SimpleMine</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <h1>SimpleMine</h1>
+      <div class="controls">
+        <label>難易度
+          <select id="difficulty">
+            <option value="easy">Easy</option>
+            <option value="normal" selected>Normal</option>
+            <option value="hard">Hard</option>
+          </select>
+        </label>
+        <button id="resetBtn">New Game</button>
+      </div>
+    </header>
+
+    <section class="status">
+      <div class="pill">💣 <span id="mineCount">0</span></div>
+      <div class="pill" id="message">左クリック: 開く / 右クリック: 旗</div>
+      <div class="pill">🚩 <span id="flagCount">0</span></div>
+    </section>
+
+    <section id="board" class="board" aria-label="Minesweeper board"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
